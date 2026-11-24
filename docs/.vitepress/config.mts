@@ -13,7 +13,8 @@ export default defineConfig({
       { text: 'Full-time', link: '/full-time' },
       { text: 'The work', link: '/role' },
       { text: 'Skills', link: '/skills' },
-      { text: 'Sources', link: '/sources' }
+      { text: 'Sources', link: '/sources' },
+      { text: 'Portfolio plan', link: '/portfolio/plan' }
     ],
     sidebar: [
       { text: 'Start here', items: [{ text: 'Overview', link: '/' }] },
@@ -35,6 +36,16 @@ export default defineConfig({
       {
         text: 'Evidence',
         items: [{ text: 'Sources & check dates', link: '/sources' }]
+      },
+      {
+        text: 'Portfolio record',
+        items: [
+          { text: 'Overview', link: '/portfolio/' },
+          { text: 'Portfolio plan', link: '/portfolio/plan' },
+          { text: 'Résumé & profile drafts', link: '/portfolio/materials' },
+          { text: 'Build record', link: '/portfolio/build' },
+          { text: 'Reviews & changes', link: '/portfolio/reviews' }
+        ]
       }
     ],
     outline: { level: [2, 3], label: 'On this page' },
