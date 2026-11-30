@@ -24,7 +24,7 @@ Plan date: Nov 15, 2026. Updated Nov 20 for the [IS117 Project Plan Guide](https
 
 1. **AI read my research.** I gave Claude my career comparison and role cards and asked it to compare page options.
 2. **Compared options:** projects first vs. problem-solving first (below), and Next.js vs. VitePress (below).
-3. **Asked for short stories and simple checks** (S1–S4, below).
+3. **Asked for short stories and simple checks** (S1–S4, below; S5 added after partner review #2).
 4. **I read and revised before any code.** I narrowed my target from "IT support or solutions engineering" to one role (Solutions Engineering), added Safwaan's 3 suggestions (below), and moved this plan off the finished portfolio site.
 
 ## Reader, goal, and evidence
@@ -69,6 +69,7 @@ I'll build both at the Build step and have a classmate try the same task on each
 | S2 | As a reviewer, I want to see what I personally did in the group project. | F2: A "My part" section in the group case study, separate from the team's work | A classmate can name one thing I did and one thing Safwaan did, using only the page |
 | S3 | As a recruiter, I want my résumé and profiles so I can keep reviewing me. | F3: Links to my résumé, GitHub, and LinkedIn | All three links open the right thing (résumé readable, my real GitHub, my real LinkedIn) |
 | S4 | As a hiring manager, I want one example of how I solve a problem. | F4: The help-ticket example: problem → steps → fix → check | A classmate can say what the problem was and how I checked the fix |
+| S5 | As a hiring manager on my phone, I want to reach all my code and contact links fast. | F5: On Version A and B, links to all 3 project repos (T-shirt, group, portfolio) plus Résumé, GitHub, and LinkedIn | On a phone, starting from the [home page](https://konradsikorski5.github.io/portfolio/), a classmate opens each of the 3 repos and the résumé, GitHub, and LinkedIn in **2 taps or fewer** each (tap 1: Version A or B; tap 2: the link). Checked Nov 29 at phone width (375px): passed after adding the portfolio repo link ([change](https://github.com/KonradSikorski5/portfolio/commit/0b5e389)) |
 
 **Deferred (not building):** a blog, a contact form, animations, and made-up testimonials.
 
@@ -150,7 +151,7 @@ I asked AI (Claude) to compare two frameworks for my main task: a recruiter open
 | Review | Feedback from Safwaan | What I revised |
 | --- | --- | --- |
 | [#1](https://github.com/KonradSikorski5/portfolio/issues/1), first plan | Found both projects, my group part, and the planned links, and said the checks were clear ([his review](https://github.com/KonradSikorski5/portfolio/issues/1)). Suggested: links next to each project, spelling out my group ownership, and profile links up top | Did all 3: project links next to each project, the agreed group split written out, and GitHub, LinkedIn, and Résumé in the top bar on every page ([change](https://github.com/KonradSikorski5/portfolio/commit/cbf5bfb)). Closed. |
-| [#2](https://github.com/KonradSikorski5/portfolio/issues/2), updated plan (Nov 23 rules) | Asked for Nov 24. He reviews the role, whether website, GitHub, and LinkedIn match, the keyboard, phone, and privacy checks, and the usage measure | **Waiting for his feedback.** I'll link it here with what I change |
+| [#2](https://github.com/KonradSikorski5/portfolio/issues/2), updated plan (Nov 23 rules) | Said moving the plan to this documentation site makes the layout comparison, React idea, and user stories cleaner to check without cluttering the portfolio ([his review](https://github.com/KonradSikorski5/portfolio/issues/2)). Asked: add a check that a hiring manager can reach all 3 project repos and my résumé and profile links within two clicks on mobile | Added story **S5** with that exact check. Tested it at phone width Nov 29: the T-shirt and group repos passed, but the portfolio repo was missing, so I added a "This site's code (GitHub)" link to Version A and B ([change](https://github.com/KonradSikorski5/portfolio/commit/0b5e389)). Now all pass. Closed. |
 
 ## AI help
 
