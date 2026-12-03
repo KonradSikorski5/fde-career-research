@@ -44,6 +44,7 @@ export default defineConfig({
           { text: 'Portfolio plan', link: '/portfolio/plan' },
           { text: 'Résumé & profile drafts', link: '/portfolio/materials' },
           { text: 'Build record', link: '/portfolio/build' },
+          { text: 'Improve record', link: '/portfolio/improve' },
           { text: 'Reviews & changes', link: '/portfolio/reviews' }
         ]
       }

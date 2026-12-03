@@ -34,7 +34,7 @@ These are checks I ran myself. They are **not** a classmate test.
 | A | Not tested yet | Not tested yet | Not tested yet | Not done yet. Planned before Build is due (Dec 3) |
 | B | Not tested yet | Not tested yet | Not tested yet | Not done yet. Planned before Build is due (Dec 3) |
 
-**Launch choice:** not decided yet. I'll pick A or B **after** the classmate test, based on which one got through all 3 tasks more easily, and record the reason here.
+**Launch choice:** Version B. See the [Improve record](/portfolio/improve).
 
 ## AI help
 

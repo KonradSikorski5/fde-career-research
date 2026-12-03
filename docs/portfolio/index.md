@@ -7,9 +7,9 @@ The planning and process record for [my portfolio](https://konradsikorski5.githu
 | Stage | Status | Link |
 | --- | --- | --- |
 | Research | Done Nov 12. My role cards and reflection are private in Canvas; the public comparison is on this site | [Two roles compared](/compare) |
-| **Plan** | **Updated Nov 24, due Nov 30** | [Plan](/portfolio/plan) · [Résumé & profile drafts](/portfolio/materials) |
-| Build | Built Nov 16. The classmate A/B test is still to do, and Build is due Dec 3 | [Build record](/portfolio/build) |
-| Improve | Not started, due Dec 6 | |
-| Reviews | Issue #1 done, #2 waiting | [Reviews & changes](/portfolio/reviews) |
+| Plan | Updated Dec 2 after instructor feedback | [Plan](/portfolio/plan) · [Résumé & profile drafts](/portfolio/materials) |
+| Build | Built Nov 16. Launch choice: Version B | [Build record](/portfolio/build) |
+| **Improve** | **Started Dec 3, due Dec 6.** Classmate test requested in issue #3 | [Improve record](/portfolio/improve) |
+| Reviews | Issue #1 done, #2 waiting for Safwaan's retry | [Reviews & changes](/portfolio/reviews) |
 
 **Finished portfolio:** [Version A](https://konradsikorski5.github.io/portfolio/a) · [Version B](https://konradsikorski5.github.io/portfolio/b) · [Résumé](https://konradsikorski5.github.io/portfolio/resume) · [Code](https://github.com/KonradSikorski5/portfolio)
