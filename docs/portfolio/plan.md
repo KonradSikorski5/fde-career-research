@@ -61,6 +61,8 @@ Both versions use the **same content** and the **same main action**. Only the or
 
 I'll build both at the Build step and have a classmate try the same task on each.
 
+**Instructor feedback (Professor Williams, Dec 1):** put the help ticket first for a Solutions Engineering recruiter, and give it four short lines: problem, what I tried, fix, and how I verified it. **Decision: do both.** Version B (help ticket first) is now my planned launch version and is listed first on the home page, and the help ticket is now those four lines ([change](https://github.com/KonradSikorski5/portfolio/commit/8d9722b)). I still build both at the Build step, because the A/B test is part of the assignment. He also said to ask my reviewer to run the two-tap check (S5) once more. I asked Safwaan on Nov 30 ([comment](https://github.com/KonradSikorski5/portfolio/issues/2#issuecomment-7267849747)), and the issue stays open until he does.
+
 ## User stories and checks (shared by A and B)
 
 | ID | Story | Essential feature | Check (someone else can tell if it passes) |

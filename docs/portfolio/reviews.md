@@ -9,4 +9,4 @@ Each review goes through these steps: peer issue → my decision → linked chan
 
 ## Open question
 
-Should the problem-solving example (B) or the projects (A) come first for a recruiter? I'll decide after a classmate tries both at the Build step.
+Should the problem-solving example (B) or the projects (A) come first for a recruiter? **Leaning B:** Professor Williams said on Dec 1 to put the help ticket first for a Solutions Engineering recruiter, so B is my planned launch version. A classmate still tries both at the Build step to confirm it.
