@@ -1,6 +1,6 @@
 # Portfolio record
 
-The planning and process record for [my portfolio](https://konradsikorski5.github.io/portfolio/a). It lives here on my documentation site, next to my career research, and **not** on the finished portfolio site.
+The planning and process record for [my portfolio](https://konradsikorski5.github.io/portfolio/). It lives here on my documentation site, next to my career research, and **not** on the finished portfolio site.
 
 **Target role:** Solutions Engineering intern.
 
