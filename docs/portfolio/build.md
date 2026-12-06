@@ -25,16 +25,18 @@ These are checks I ran myself. They are **not** a classmate test.
 | A and B have exactly the same sections                                                         | Pass. Both are built from the same three shared parts                                                         |
 | Course projects are labeled as course projects, and the group project is labeled "in progress" | Pass                                                                                                          |
 
-## Classmate A/B test (pending)
+## Classmate A/B test (done Dec 6)
 
-**Task for the classmate:** starting from Version A, then Version B, (1) find the T-shirt project, (2) say what I did in the group project, and (3) open my résumé. No help from me.
+**Task for the classmate:** on Version A and on Version B, (1) find the T-shirt project, (2) say what I did in the group project, and (3) open my résumé. No help from me. Safwaan did this on Dec 6 as part of [issue #3](https://github.com/KonradSikorski5/portfolio/issues/3) ([his comment](https://github.com/KonradSikorski5/portfolio/issues/3#issuecomment-7463376842)). He went through both layouts and wrote one result for both, plus which one was easier.
 
-| Version | Found T-shirt project? | Named my group part? | Opened résumé? | Notes                                             |
-| ------- | ---------------------- | -------------------- | -------------- | ------------------------------------------------- |
-| A       | Not tested yet         | Not tested yet       | Not tested yet | Not done yet. Planned before Build is due (Dec 3) |
-| B       | Not tested yet         | Not tested yet       | Not tested yet | Not done yet. Planned before Build is due (Dec 3) |
+| Version               | Found T-shirt project? | Named my group part?                                                           | Opened résumé? | Notes                                                                                     |
+| --------------------- | ---------------------- | ------------------------------------------------------------------------------ | -------------- | ----------------------------------------------------------------------------------------- |
+| A (projects first)    | Yes                    | Yes. He named the research, the docs site, and my Version A store page (PR #4) | Yes            | **He found A easier.** Both projects and the repo links are at the top, with no scrolling |
+| B (help ticket first) | Yes                    | Yes, same answer                                                               | Yes            | Everything was found, but the projects are lower on the page                              |
 
-**Launch choice:** Version B. See the [Improve record](/portfolio/improve).
+On both: the only slow part was the GitHub and LinkedIn links in the top bar, which were small icons. I changed them to text links ([commit a64bd80](https://github.com/KonradSikorski5/portfolio/commit/a64bd80)) and asked him to try again.
+
+**Launch choice:** Version B, because Professor Williams said to put the help ticket first for a Solutions Engineering recruiter. Safwaan liked A better, and I wrote that down. See the [Improve record](/portfolio/improve).
 
 ## AI help
 
