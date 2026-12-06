@@ -22,17 +22,20 @@ These are **drafts** for the Plan step.
 >
 > **Full Shift: individual simulated T-shirt store** · IS117 · Fall 2026
 > https://konradsikorski5.github.io/is117-brand-studio-ks2334/
+>
 > - Compared three real stores (Buck Mason, ASKET, Uniqlo) and chose an audience: students who go from class straight to work.
 > - Chose the brand name, promise, and logo idea from options I compared. The code was written with AI help.
 > - Answered peer review: declined to add fabric numbers I couldn't prove, and added a keyboard-focus browser test that fails if the focus outline is removed.
 >
-> **Exit Fresh: team business project (with Safwaan)** · IS117 · Fall 2026 · *in progress*
+> **Exit Fresh: team business project (with Safwaan)** · IS117 · Fall 2026 · _in progress_
 > https://konradsikorski5.github.io/is117-group-business/
+>
 > - Picked the business idea (an interior car-care kit with a scent) and checked three competitor sites (Chemical Guys, Armor All, Little Trees).
 > - Wrote the shared research and set up the team's documentation site and review issue.
 >
 > **Career research site** · IS117 · Fall 2026
 > https://konradsikorski5.github.io/fde-career-research/
+>
 > - Collected 19 real Forward Deployed Engineer job postings from employer job boards and checked every link.
 > - Compared two roles side by side and turned one finding into a portfolio decision.
 >

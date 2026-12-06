@@ -10,15 +10,15 @@ Plan date: Nov 15, 2026. Updated Nov 20 for the [IS117 Project Plan Guide](https
 
 **Same direction everywhere:**
 
-| Where | What it says | Work that backs it up |
-| --- | --- | --- |
-| Website | Intro: "I'm aiming for a solutions engineering intern role" | [Help ticket](https://github.com/KonradSikorski5/is117-brand-studio-ks2334/blob/main/docs/help-ticket-size-focus.md) (problem → steps → fix → check), Full Shift checkout, Exit Fresh research |
-| GitHub | Profile bio and profile README name the same role and link the portfolio | My 3 project repos: [T-shirt](https://github.com/KonradSikorski5/is117-brand-studio-ks2334), [group](https://github.com/KonradSikorski5/is117-group-business), [portfolio](https://github.com/KonradSikorski5/portfolio) |
-| LinkedIn | Headline names the same role | The Full Shift and Exit Fresh projects on my profile |
+| Where    | What it says                                                             | Work that backs it up                                                                                                                                                                                                    |
+| -------- | ------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Website  | Intro: "I'm aiming for a solutions engineering intern role"              | [Help ticket](https://github.com/KonradSikorski5/is117-brand-studio-ks2334/blob/main/docs/help-ticket-size-focus.md) (problem → steps → fix → check), Full Shift checkout, Exit Fresh research                           |
+| GitHub   | Profile bio and profile README name the same role and link the portfolio | My 3 project repos: [T-shirt](https://github.com/KonradSikorski5/is117-brand-studio-ks2334), [group](https://github.com/KonradSikorski5/is117-group-business), [portfolio](https://github.com/KonradSikorski5/portfolio) |
+| LinkedIn | Headline names the same role                                             | The Full Shift and Exit Fresh projects on my profile                                                                                                                                                                     |
 
 ## One small idea
 
-**Put one problem-solving example where a recruiter sees it right away.** Solutions engineers spend their day figuring out why something broke and explaining the fix. My help ticket shows exactly that, so Version B puts it first. I can explain it in one sentence: *show the skill the role asks for before anything else.*
+**Put one problem-solving example where a recruiter sees it right away.** Solutions engineers spend their day figuring out why something broke and explaining the fix. My help ticket shows exactly that, so Version B puts it first. I can explain it in one sentence: _show the skill the role asks for before anything else._
 
 ## How I made this plan
 
@@ -40,8 +40,6 @@ Plan date: Nov 15, 2026. Updated Nov 20 for the [IS117 Project Plan Guide](https
 
 These are **course projects**, not jobs. The portfolio will say so.
 
-
-
 ## Brand brief
 
 - **Promise:** "See what I built and how I checked it."
@@ -52,12 +50,12 @@ These are **course projects**, not jobs. The portfolio will say so.
 
 Both versions use the **same content** and the **same main action**. Only the order changes.
 
-| | A. Projects first | B. Problem-solving first |
-|---|---|---|
-| Top of page | Short intro, then two project cards (T-shirt, group) | Short intro, then one "how I fix problems" example (the help ticket) |
-| Then | My contribution in each project → résumé and profiles | Two project cards → my contribution → résumé and profiles |
-| Why try it | Recruiters can see projects right away | It shows the skill both roles asked for (explaining a problem step by step) right away |
-| Risk | The problem-solving example is further down | Projects are one scroll further down |
+|             | A. Projects first                                     | B. Problem-solving first                                                               |
+| ----------- | ----------------------------------------------------- | -------------------------------------------------------------------------------------- |
+| Top of page | Short intro, then two project cards (T-shirt, group)  | Short intro, then one "how I fix problems" example (the help ticket)                   |
+| Then        | My contribution in each project → résumé and profiles | Two project cards → my contribution → résumé and profiles                              |
+| Why try it  | Recruiters can see projects right away                | It shows the skill both roles asked for (explaining a problem step by step) right away |
+| Risk        | The problem-solving example is further down           | Projects are one scroll further down                                                   |
 
 I'll build both at the Build step and have a classmate try the same task on each.
 
@@ -65,26 +63,26 @@ I'll build both at the Build step and have a classmate try the same task on each
 
 ## User stories and checks (shared by A and B)
 
-| ID | Story | Essential feature | Check (someone else can tell if it passes) |
-|---|---|---|---|
-| S1 | As a recruiter, I want to find two projects fast so I can look at real work. | F1: Two project cards (T-shirt and group) with a live site link and a repo link | From the home page, a classmate opens both project sites and both repos in under 1 minute without help |
-| S2 | As a reviewer, I want to see what I personally did in the group project. | F2: A "My part" section in the group case study, separate from the team's work | A classmate can name one thing I did and one thing Safwaan did, using only the page |
-| S3 | As a recruiter, I want my résumé and profiles so I can keep reviewing me. | F3: Links to my résumé, GitHub, and LinkedIn | All three links open the right thing (résumé readable, my real GitHub, my real LinkedIn) |
-| S4 | As a hiring manager, I want one example of how I solve a problem. | F4: The help-ticket example: problem → steps → fix → check | A classmate can say what the problem was and how I checked the fix |
-| S5 | As a hiring manager on my phone, I want to reach all my code and contact links fast. | F5: On Version A and B, links to all 3 project repos (T-shirt, group, portfolio) plus Résumé, GitHub, and LinkedIn | On a phone, starting from the [home page](https://konradsikorski5.github.io/portfolio/), a classmate opens each of the 3 repos and the résumé, GitHub, and LinkedIn in **2 taps or fewer** each (tap 1: Version A or B; tap 2: the link). Checked Nov 29 at phone width (375px): passed after adding the portfolio repo link ([change](https://github.com/KonradSikorski5/portfolio/commit/0b5e389)) |
+| ID  | Story                                                                                | Essential feature                                                                                                  | Check (someone else can tell if it passes)                                                                                                                                                                                                                                                                                                                                                           |
+| --- | ------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| S1  | As a recruiter, I want to find two projects fast so I can look at real work.         | F1: Two project cards (T-shirt and group) with a live site link and a repo link                                    | From the home page, a classmate opens both project sites and both repos in under 1 minute without help                                                                                                                                                                                                                                                                                               |
+| S2  | As a reviewer, I want to see what I personally did in the group project.             | F2: A "My part" section in the group case study, separate from the team's work                                     | A classmate can name one thing I did and one thing Safwaan did, using only the page                                                                                                                                                                                                                                                                                                                  |
+| S3  | As a recruiter, I want my résumé and profiles so I can keep reviewing me.            | F3: Links to my résumé, GitHub, and LinkedIn                                                                       | All three links open the right thing (résumé readable, my real GitHub, my real LinkedIn)                                                                                                                                                                                                                                                                                                             |
+| S4  | As a hiring manager, I want one example of how I solve a problem.                    | F4: The help-ticket example: problem → steps → fix → check                                                         | A classmate can say what the problem was and how I checked the fix                                                                                                                                                                                                                                                                                                                                   |
+| S5  | As a hiring manager on my phone, I want to reach all my code and contact links fast. | F5: On Version A and B, links to all 3 project repos (T-shirt, group, portfolio) plus Résumé, GitHub, and LinkedIn | On a phone, starting from the [home page](https://konradsikorski5.github.io/portfolio/), a classmate opens each of the 3 repos and the résumé, GitHub, and LinkedIn in **2 taps or fewer** each (tap 1: Version A or B; tap 2: the link). Checked Nov 29 at phone width (375px): passed after adding the portfolio repo link ([change](https://github.com/KonradSikorski5/portfolio/commit/0b5e389)) |
 
 **Deferred (not building):** a blog, a contact form, animations, and made-up testimonials.
 
 ## Professional materials plan
 
-| Item | Where it is now | Plan |
-|---|---|---|
-| GitHub profile | [github.com/KonradSikorski5](https://github.com/KonradSikorski5) (exists) | Add a short profile README and pin my 3 project repos |
-| LinkedIn | [linkedin.com/in/konrad-sikorski-3406323b0/](https://www.linkedin.com/in/konrad-sikorski-3406323b0/) (exists). [Draft headline and About](/portfolio/materials#linkedin-draft) | Update my headline and About to match the draft, and add my two projects |
-| Résumé | **[Draft](/portfolio/materials#resume-draft)** | One-page PDF in this repo: NJIT, relevant courses, and the 3 projects, with only true claims |
-| T-shirt repo | [is117-brand-studio-ks2334](https://github.com/KonradSikorski5/is117-brand-studio-ks2334) | Link it from the T-shirt case study |
-| Group repo | [is117-group-business](https://github.com/KonradSikorski5/is117-group-business) | Both Safwaan and I link the same shared repo |
-| Portfolio repo | [portfolio](https://github.com/KonradSikorski5/portfolio) | This repo; the site gets built here |
+| Item           | Where it is now                                                                                                                                                                | Plan                                                                                         |
+| -------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | -------------------------------------------------------------------------------------------- |
+| GitHub profile | [github.com/KonradSikorski5](https://github.com/KonradSikorski5) (exists)                                                                                                      | Add a short profile README and pin my 3 project repos                                        |
+| LinkedIn       | [linkedin.com/in/konrad-sikorski-3406323b0/](https://www.linkedin.com/in/konrad-sikorski-3406323b0/) (exists). [Draft headline and About](/portfolio/materials#linkedin-draft) | Update my headline and About to match the draft, and add my two projects                     |
+| Résumé         | **[Draft](/portfolio/materials#resume-draft)**                                                                                                                                 | One-page PDF in this repo: NJIT, relevant courses, and the 3 projects, with only true claims |
+| T-shirt repo   | [is117-brand-studio-ks2334](https://github.com/KonradSikorski5/is117-brand-studio-ks2334)                                                                                      | Link it from the T-shirt case study                                                          |
+| Group repo     | [is117-group-business](https://github.com/KonradSikorski5/is117-group-business)                                                                                                | Both Safwaan and I link the same shared repo                                                 |
+| Portfolio repo | [portfolio](https://github.com/KonradSikorski5/portfolio)                                                                                                                      | This repo; the site gets built here                                                          |
 
 ## Data, states, and limits
 
@@ -110,11 +108,11 @@ The documentary ([React.js: The Documentary](https://www.youtube.com/watch?v=8pD
 
 I asked AI (Claude) to compare two frameworks for my main task: a recruiter opens my portfolio on GitHub Pages and finds my projects and résumé.
 
-|  | Next.js | VitePress |
-| --- | --- | --- |
-| Static build for GitHub Pages | `output: 'export'` | Builds to `.vitepress/dist` by default |
-| Writing pages | React components | Mostly Markdown, with Vue components when needed |
-| Fit for my site | More power than a content site needs | Made for content pages like mine |
+|                               | Next.js                              | VitePress                                        |
+| ----------------------------- | ------------------------------------ | ------------------------------------------------ |
+| Static build for GitHub Pages | `output: 'export'`                   | Builds to `.vitepress/dist` by default           |
+| Writing pages                 | React components                     | Mostly Markdown, with Vue components when needed |
+| Fit for my site               | More power than a content site needs | Made for content pages like mine                 |
 
 - **My choice: VitePress.** My portfolio is mostly text, links, and project write-ups, so writing pages in Markdown is fast and easy to keep up to date. It builds a static site that GitHub Pages can serve without running a server.
 - **One tradeoff:** VitePress is made for content, not apps. If I wanted something app-like, such as a live project demo inside the portfolio, Next.js would handle it better. For now I link to my live projects instead.
@@ -150,10 +148,10 @@ I asked AI (Claude) to compare two frameworks for my main task: a recruiter open
 
 ## Partner review: feedback and what I revised
 
-| Review | Feedback from Safwaan | What I revised |
-| --- | --- | --- |
-| [#1](https://github.com/KonradSikorski5/portfolio/issues/1), first plan | Found both projects, my group part, and the planned links, and said the checks were clear ([his review](https://github.com/KonradSikorski5/portfolio/issues/1)). Suggested: links next to each project, spelling out my group ownership, and profile links up top | Did all 3: project links next to each project, the agreed group split written out, and GitHub, LinkedIn, and Résumé in the top bar on every page ([change](https://github.com/KonradSikorski5/portfolio/commit/cbf5bfb)). Closed. |
-| [#2](https://github.com/KonradSikorski5/portfolio/issues/2), updated plan (Nov 23 rules) | Said moving the plan to this documentation site makes the layout comparison, React idea, and user stories cleaner to check without cluttering the portfolio ([his review](https://github.com/KonradSikorski5/portfolio/issues/2)). Asked: add a check that a hiring manager can reach all 3 project repos and my résumé and profile links within two clicks on mobile | **Decision: fix**, because the assignment asks for links to all three repos, and I had no story checking them on a phone. Added story **S5** with that exact check. Tested it at phone width Nov 29: the T-shirt and group repos passed, but the portfolio repo was missing, so I added a "This site's code (GitHub)" link to Version A and B ([change](https://github.com/KonradSikorski5/portfolio/commit/0b5e389)). Now all pass. Asked him to retry before I close it ([comment](https://github.com/KonradSikorski5/portfolio/issues/2#issuecomment-7267849747)). |
+| Review                                                                                   | Feedback from Safwaan                                                                                                                                                                                                                                                                                                                                                 | What I revised                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     |
+| ---------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [#1](https://github.com/KonradSikorski5/portfolio/issues/1), first plan                  | Found both projects, my group part, and the planned links, and said the checks were clear ([his review](https://github.com/KonradSikorski5/portfolio/issues/1)). Suggested: links next to each project, spelling out my group ownership, and profile links up top                                                                                                     | Did all 3: project links next to each project, the agreed group split written out, and GitHub, LinkedIn, and Résumé in the top bar on every page ([change](https://github.com/KonradSikorski5/portfolio/commit/cbf5bfb)). Closed.                                                                                                                                                                                                                                                                                                                                                  |
+| [#2](https://github.com/KonradSikorski5/portfolio/issues/2), updated plan (Nov 23 rules) | Said moving the plan to this documentation site makes the layout comparison, React idea, and user stories cleaner to check without cluttering the portfolio ([his review](https://github.com/KonradSikorski5/portfolio/issues/2)). Asked: add a check that a hiring manager can reach all 3 project repos and my résumé and profile links within two clicks on mobile | **Decision: fix**, because the assignment asks for links to all three repos, and I had no story checking them on a phone. Added story **S5** with that exact check. Tested it at phone width Nov 29: the T-shirt and group repos passed, but the portfolio repo was missing, so I added a "This site's code (GitHub)" link to Version A and B ([change](https://github.com/KonradSikorski5/portfolio/commit/0b5e389)). Now all pass. **Retry passed Dec 6** at 375px ([his retry](https://github.com/KonradSikorski5/portfolio/issues/2#issuecomment-7463395231)), so I closed it. |
 
 ## AI help
 
