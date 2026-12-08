@@ -11,12 +11,10 @@ export default defineConfig({
       { text: 'Compare', link: '/compare' },
       { text: 'Internships', link: '/internships' },
       { text: 'Full-time', link: '/full-time' },
-      { text: 'The work', link: '/role' },
       { text: 'Skills', link: '/skills' },
       { text: 'Sources', link: '/sources' },
       { text: 'Portfolio plan', link: '/portfolio/plan' },
-      { text: 'My portfolio', link: 'https://konradsikorski5.github.io/portfolio/' },
-      { text: 'Code', link: 'https://github.com/KonradSikorski5/fde-career-research' }
+      { text: 'My portfolio', link: 'https://konradsikorski5.github.io/portfolio/' }
     ],
     sidebar: [
       { text: 'Start here', items: [{ text: 'Overview', link: '/' }] },
