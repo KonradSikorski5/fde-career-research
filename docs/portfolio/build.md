@@ -23,7 +23,7 @@ These are checks I ran myself. They are **not** a classmate test.
 | ---------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------- |
 | Every link on A, B, and the résumé opens                                                       | Pass. Checked with a link checker after publishing (LinkedIn blocks automated checks, so I opened it by hand) |
 | A and B have exactly the same sections                                                         | Pass. Both are built from the same three shared parts                                                         |
-| Course projects are labeled as course projects, and the group project is labeled "in progress" | Pass                                                                                                          |
+| Course projects are labeled as course projects, and the group project is labeled "in progress" | Pass (label removed after the outside test on Dec 8)                                                          |
 
 ## Classmate A/B test (done Dec 6)
 
