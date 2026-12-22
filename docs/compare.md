@@ -46,7 +46,7 @@ I'm not choosing one yet. Both share the same first skill to prove.
 |---|---|
 | **Finding** | Both postings ask for explaining a problem step by step and finding its cause (evidence above). |
 | **Decision** | My first portfolio piece is a help-ticket-style case study of one real fix from my [Brand Studio repo](https://github.com/KonradSikorski5/is117-brand-studio-ks2334): problem, steps to reproduce, fix, and how I checked it. |
-| **Done so far** | The write-up exists: [Help ticket: can keyboard users see which size is selected?](https://github.com/KonradSikorski5/is117-brand-studio-ks2334/blob/main/docs/help-ticket-size-focus.md) (written Nov 12, 2026). |
+| **Done** | The write-up exists: [Help ticket: can keyboard users see which size is selected?](https://github.com/KonradSikorski5/is117-brand-studio-ks2334/blob/main/docs/help-ticket-size-focus.md) (written Nov 12, 2026). |
 | **Check (done Nov 15)** | A classmate follows only my written steps. **Result:** Safwaan followed the help ticket on his own and recorded "Yes, worked — keyboard focus ring is clearly visible on all size options" ([PR #8](https://github.com/KonradSikorski5/is117-brand-studio-ks2334/pull/8)). The write-up passed. |
 
 ::: tip Observed result

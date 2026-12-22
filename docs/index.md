@@ -16,7 +16,7 @@ More: [What the role does](/role)
 
 | I want to… | Go to |
 |---|---|
-| See internships I could apply to | [Internships](/internships): 6 open postings |
+| See internships I could apply to | [Internships](/internships): 6 postings (4 still open after the Dec 10 re-check) |
 | Check if I'm eligible right now | [Can a current student apply?](/internships#can-a-current-student-apply) |
 | See entry-level and experienced full-time jobs | [Full-time](/full-time): 3 new-grad, 10 experienced |
 | Know which skills keep showing up | [Skills](/skills): count table + what to build |

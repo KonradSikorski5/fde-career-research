@@ -1,6 +1,6 @@
 # Professional materials (drafts)
 
-These are **drafts** for the Plan step.
+These are **drafts** for the Plan step. _(Dec 22: kept as drafts on purpose. The final version is my [résumé](https://konradsikorski5.github.io/portfolio/resume).)_
 
 ## Résumé draft
 

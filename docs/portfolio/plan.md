@@ -88,7 +88,7 @@ I'll build both at the Build step and have a classmate try the same task on each
 
 - **Data:** static pages and links only. No forms, no database, no visitor data.
 - **States:** home page loaded; project opened; résumé or profile opened.
-- **Limits:** the group project is still in progress, so its case study will show only what's done and label the rest as planned. Course projects aren't work experience, and I won't present them that way.
+- **Limits:** (Updated Dec 10) Exit Fresh is finished: both versions are built, retested, and tried by an outside classmate. Course projects aren't work experience, and I won't present them that way.
 
 ## Build first, save for later
 
